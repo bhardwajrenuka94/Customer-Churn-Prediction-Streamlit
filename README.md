@@ -2,10 +2,11 @@
 
 An interactive Streamlit web application that estimates telecom customer churn probability, flags high-risk accounts using a tuned probability threshold, highlights top model drivers, and suggests targeted retention actions.
 
-## Links
+## Live Demo & Links
+- **Live App:** [Customer Churn Prediction Streamlit App](https://customer-churn-prediction-app-5wrpmogd9mef9nrdgvnuse.streamlit.app/)
+- **Streamlit Community Cloud:** [share.streamlit.io](https://share.streamlit.io/)
 - **GitHub Repository:** [Customer-Churn-Prediction-Streamlit](https://github.com/bhardwajrenuka94/Customer-Churn-Prediction-Streamlit)
-- **Streamlit Community Cloud:** [share.streamlit.io](https://share.streamlit.io)
-- **LinkedIn:** [Renuka Bhardwaj](https://www.linkedin.com/in/renuka-bhardwaj-9b93b62a7/)
+- **LinkedIn:** [Renuka Bhardwaj](https://www.linkedin.com/in/renuka-bhardwaj-9b93b62a7)
 - **Documentation:** [Scikit-Learn Random Forest](https://scikit-learn.org/stable/modules/generated/sklearn.ensemble.RandomForestClassifier.html) | [Imbalanced-Learn SMOTE](https://imbalanced-learn.org/stable/references/generated/imblearn.over_sampling.SMOTE.html) | [Streamlit Docs](https://docs.streamlit.io/) | [Plotly Python](https://plotly.com/python/)
 
 ## Overview
