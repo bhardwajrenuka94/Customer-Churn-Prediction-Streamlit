@@ -1,6 +1,6 @@
-streamlit==1.41.1
-scikit-learn==1.5.2
-imbalanced-learn==0.12.4
-numpy==1.26.4
-pandas==2.2.3
-plotly==5.24.1
+streamlit
+scikit-learn
+imbalanced-learn
+numpy
+pandas
+plotly
